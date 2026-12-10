@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Virtual environments and local settings
+venv/
+env/
+.env.local
+.env.*.local
+
+# Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local test data and reports
+test/integration/local/
+test/unit/local/
+test/unit/seektransfer-source-context.xml
+
+# Home Assistant data
+secrets.yaml
+automations.yaml
+groups.yaml
+scenes.yaml
+scripts.yaml
+*.db
+*.log
+
+/review.md

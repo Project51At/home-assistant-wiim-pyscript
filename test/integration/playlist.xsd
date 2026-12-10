@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+@file		test/integration/playlist.xsd
+@brief		Defines the outer structure of a saved WiiM queue.
+@details	Track element names are numbered by the player. XSD 1.0 wildcards
+preserve compatibility with those names and with player-specific metadata.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="PlayList">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ListName">
+					<xs:simpleType>
+						<xs:restriction base="xs:string">
+							<xs:minLength value="1"/>
+						</xs:restriction>
+					</xs:simpleType>
+				</xs:element>
+				<xs:element name="ListInfo" minOccurs="0">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:any minOccurs="0" maxOccurs="unbounded" processContents="skip"/>
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="Tracks">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:any minOccurs="1" maxOccurs="unbounded" processContents="skip"/>
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
